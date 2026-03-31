@@ -148,21 +148,6 @@
     display: none;
 }
 
-@media screen and (max-width:1200px) {
-    .phone_display {
-        display: block;
-    }
-}
-
-    color: #000000;
-    text-decoration: none;
-    font-size: 1rem;
-    font-weight: 600;
-}
-
-.phone_display a:hover {
-    color: #333333;
-}
 .phone_display a {
     color: var(--black);
     text-decoration: none;
@@ -186,7 +171,7 @@
 }
 
 .nav_right_icon {
-    font-size: 1.1rem;#e8e8e8
+    font-size: 1.1rem;
     background-color: var(--primary-light);
     padding: 12px;
     border-radius: 50%;
