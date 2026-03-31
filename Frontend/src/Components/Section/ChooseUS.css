@@ -1,0 +1,446 @@
+.teams {
+    width: 99%;
+    margin: auto;
+    flex-direction: column;
+    background: linear-gradient(135deg, #f0f0f0 0%, #e8e8e8 100%);
+    border-radius: 30px;
+    margin-bottom: 50px;
+    position: relative;
+    padding: 80px 50px;
+}
+
+.team_title {
+    text-align: center;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.team_title h2 {
+    color: var(--black);
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.team_title h6 {
+    color: var(--gray-light);
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.team_wrapper {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    place-items: center;
+    place-content: center;
+    gap: 25px;
+}
+
+.team_item {
+    height: 100%;
+    min-height: 320px;
+    width: 100%;
+    background-color: var(--white);
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.team_item:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transform: translateY(-8px);
+}
+
+.team_icon {
+    background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+    min-width: 70px;
+    min-height: 70px;
+    padding: 15px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    color: var(--black);
+    transition: all 0.3s ease;
+}
+
+.team_item:hover .team_icon {
+    background: linear-gradient(135deg, #333333 0%, #000000 100%);
+    color: var(--white);
+}
+
+.team_item h4 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    font-family: var(--Parkinsans-font);
+    line-height: 1.8rem;
+    color: var(--black);
+}
+
+.team_item p {
+    color: var(--gray-light);
+    font-size: 0.95rem;
+    line-height: 1.6rem;
+    flex-grow: 1;
+}
+
+/* Counter Section */
+.counter {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 0;
+    padding: 50px 30px;
+    margin-top: 40px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.counter_col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    padding: 20px 30px;
+    gap: 10px;
+    transition: all 0.3s ease;
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.counter_col:last-child {
+    border-right: none;
+}
+
+.counter_col:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.counter_icon {
+    display: none;
+}
+
+.counter_col h4 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: var(--white);
+    font-family: var(--Parkinsans-font);
+    margin: 0;
+    line-height: 1;
+    display: flex;
+    gap: 3px;
+    align-items: baseline;
+    justify-content: center;
+}
+
+.counter_col h4 span:nth-child(2) {
+    position: static;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.counter_col p {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.75);
+    margin: 0;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    line-height: 1.3;
+    white-space: normal;
+    max-width: 100%;
+}
+
+.counter_col:nth-child(3) h4 span:nth-child(2) {
+    position: static;
+}
+
+.counter_col:nth-child(4) h4 span:nth-child(2) {
+    position: static;
+}
+
+/* Button Section */
+.teams_btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.teams_btn .btn2 {
+    width: 200px;
+    background-color: var(--black);
+    color: var(--white);
+    padding: 14px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    font-family: var(--Outfit-font);
+}
+
+.teams_btn .btn2:hover {
+    background-color: var(--gray-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1400px) {
+    .team_wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .counter {
+        padding: 40px 25px;
+    }
+
+    .counter_col {
+        padding: 18px 20px;
+    }
+
+    .counter_col h4 {
+        font-size: 2.6rem;
+    }
+
+    .counter_col h4 span:nth-child(2) {
+        font-size: 1.7rem;
+    }
+
+    .counter_col p {
+        font-size: 0.7rem;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .teams {
+        padding: 60px 40px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .teams {
+        padding: 50px 30px;
+    }
+
+    .team_title h2 {
+        font-size: 2.2rem;
+    }
+
+    .counter {
+        flex-direction: row;
+        padding: 35px 20px;
+    }
+
+    .counter_col {
+        padding: 15px 15px;
+    }
+
+    .counter_col h4 {
+        font-size: 2.2rem;
+    }
+
+    .counter_col h4 span:nth-child(2) {
+        font-size: 1.4rem;
+    }
+
+    .counter_col p {
+        font-size: 0.65rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .team_wrapper {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+
+    .counter {
+        flex-direction: column;
+        gap: 0;
+        margin-top: 35px;
+        padding: 30px 20px;
+    }
+
+    .counter_col {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+        padding: 18px 20px;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .counter_col:last-child {
+        border-bottom: none;
+    }
+
+    .counter_icon {
+        display: none;
+    }
+
+    .counter_col h4 {
+        font-size: 1.9rem;
+        flex-direction: row;
+    }
+
+    .counter_col h4 span:nth-child(2) {
+        left: auto;
+        font-size: 1.2rem;
+        position: static;
+    }
+
+    .counter_col:nth-child(3) h4 span:nth-child(2) {
+        left: auto;
+    }
+
+    .counter_col:nth-child(4) h4 span:nth-child(2) {
+        left: auto;
+    }
+
+    .counter_col p {
+        font-size: 0.65rem;
+        white-space: normal;
+        margin-top: 0;
+        color: rgba(255, 255, 255, 0.75);
+    }
+
+    .teams {
+        border-radius: 25px;
+        padding: 40px 20px;
+    }
+
+    .team_title h2 {
+        font-size: 1.8rem;
+    }
+
+    .team_icon {
+        min-width: 60px;
+        min-height: 60px;
+        font-size: 30px;
+    }
+
+    .team_item h4 {
+        font-size: 1.2rem;
+    }
+
+    .teams_btn {
+        margin-top: 40px;
+    }
+
+    .teams_btn .btn2 {
+        width: 160px;
+        padding: 12px 25px;
+        font-size: 0.95rem;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .teams {
+        padding: 30px 15px;
+        border-radius: 20px;
+        margin-bottom: 30px;
+    }
+
+    .team_title h2 {
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+
+    .team_title h6 {
+        font-size: 0.85rem;
+    }
+
+    .team_wrapper {
+        gap: 15px;
+    }
+
+    .team_item {
+        padding: 25px 20px;
+        min-height: 280px;
+        gap: 15px;
+    }
+
+    .team_item h4 {
+        font-size: 1.1rem;
+    }
+
+    .team_item p {
+        font-size: 0.9rem;
+    }
+
+    .team_icon {
+        min-width: 55px;
+        min-height: 55px;
+        font-size: 28px;
+    }
+
+    .counter {
+        grid-template-columns: repeat(1, 1fr);
+        margin-top: 30px;
+        gap: 0;
+        padding: 25px 15px;
+    }
+
+    .counter_col {
+        padding: 16px 15px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        gap: 10px;
+    }
+
+    .counter_col:last-child {
+        border-bottom: none;
+    }
+
+    .counter_icon {
+        display: none;
+    }
+
+    .counter_col h4 {
+        font-size: 1.7rem;
+    }
+
+    .counter_col h4 span:nth-child(2) {
+        font-size: 1.1rem;
+        left: auto;
+        position: static;
+    }
+
+    .counter_col:nth-child(3) h4 span:nth-child(2) {
+        left: auto;
+    }
+
+    .counter_col:nth-child(4) h4 span:nth-child(2) {
+        left: auto;
+    }
+
+    .counter_col p {
+        font-size: 0.6rem;
+        white-space: normal;
+        margin-top: 0;
+        color: rgba(255, 255, 255, 0.75);
+    }
+
+    .teams_btn .btn2 {
+        width: 140px;
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}
+
+
+
+

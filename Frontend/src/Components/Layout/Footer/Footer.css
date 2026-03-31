@@ -1,0 +1,431 @@
+/* Footer */
+.footer {
+  width: 100%;
+  background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+  color: #ffffff;
+  padding: 80px 0 0 0;
+  position: relative;
+  margin-top: 50px;
+  font-family: 'Outfit', sans-serif;
+}
+
+.footer_container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0px 20px 40px 20px;
+}
+
+.footer_content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+/* Company Info Section */
+.footer_section.company_info {
+  grid-column: span 1;
+}
+
+.footer_logo {
+  margin-bottom: 25px;
+}
+
+.footer_logo h3 {
+  font-family: 'Parkinsans', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.footer_logo p {
+  font-size: 0.9rem;
+  color: #cccccc;
+  margin: 0;
+  font-weight: 500;
+}
+
+.company_description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #b3b3b3;
+  margin-bottom: 25px;
+}
+
+.contact_highlight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px 20px;
+  border-radius: 12px;
+  border-left: 3px solid #ffffff;
+  margin-top: 20px;
+}
+
+.contact_highlight i {
+  font-size: 1.3rem;
+  color: #ffffff;
+}
+
+.contact_highlight span {
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+/* Footer Sections */
+.footer_section {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer_section h4 {
+  font-family: 'Parkinsans', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0 0 25px 0;
+  color: #ffffff;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.footer_section h4:after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 2px;
+}
+
+/* Links */
+.footer_links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer_links li a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #b3b3b3;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.footer_links li a:hover {
+  color: #ffffff;
+  padding-left: 5px;
+}
+
+.footer_links li a i {
+  font-size: 0.8rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.footer_links li a:hover i {
+  opacity: 1;
+}
+
+/* Working Hours */
+.hours_container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hour_item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.hour_item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateX(5px);
+}
+
+.hour_item .day {
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+.hour_item .time {
+  color: #cccccc;
+  font-size: 0.9rem;
+}
+
+.emergency_note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 20px;
+  border-left: 3px solid #ffffff;
+}
+
+.emergency_note i {
+  font-size: 1.2rem;
+  color: #ffffff;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.emergency_note p {
+  font-size: 0.9rem;
+  color: #b3b3b3;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Divider */
+.footer_divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.1) 50%, transparent 100%);
+  margin: 40px 0;
+}
+
+/* Footer Bottom */
+.footer_bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.footer_copyright p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #808080;
+}
+
+.footer_policies {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer_policies a {
+  color: #808080;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.footer_policies a:hover {
+  color: #ffffff;
+}
+
+.footer_policies .separator {
+  color: #404040;
+}
+
+/* Footer Accent */
+.footer_accent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #ffffff 0%, #cccccc 50%, #ffffff 100%);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+  .footer_content {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 50px;
+  }
+
+  .footer_logo h3 {
+    font-size: 1.8rem;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .footer_container {
+    padding: 60px 20px 30px 20px;
+  }
+
+  .footer_content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+  .footer_section.company_info {
+    grid-column: span 2;
+  }
+
+  .footer_bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer_copyright p {
+    font-size: 0.85rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .footer {
+    margin-top: 60px;
+  }
+
+  .footer_container {
+    padding: 50px 15px 25px 15px;
+  }
+
+  .footer_content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer_section.company_info {
+    grid-column: span 1;
+  }
+
+  .footer_section h4 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+  }
+
+  .footer_logo h3 {
+    font-size: 1.6rem;
+  }
+
+  .company_description {
+    font-size: 0.9rem;
+  }
+
+  .footer_links {
+    gap: 12px;
+  }
+
+  .footer_links li a {
+    font-size: 0.9rem;
+  }
+
+  .hours_container {
+    gap: 15px;
+  }
+
+  .hour_item {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+
+  .footer_divider {
+    margin: 30px 0;
+  }
+
+  .footer_bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .footer_policies {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .footer_policies .separator {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .footer_container {
+    padding: 40px 12px 20px 12px;
+  }
+
+  .footer_content {
+    gap: 30px;
+  }
+
+  .footer_section h4 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+  }
+
+  .footer_section h4:after {
+    width: 35px;
+    height: 2px;
+  }
+
+  .footer_logo h3 {
+    font-size: 1.4rem;
+  }
+
+  .footer_logo p {
+    font-size: 0.85rem;
+  }
+
+  .company_description {
+    font-size: 0.85rem;
+  }
+
+  .contact_highlight {
+    padding: 12px 15px;
+  }
+
+  .contact_highlight i {
+    font-size: 1.1rem;
+  }
+
+  .contact_highlight span {
+    font-size: 0.9rem;
+  }
+
+  .footer_links {
+    gap: 10px;
+  }
+
+  .footer_links li a {
+    font-size: 0.85rem;
+  }
+
+  .hours_container {
+    gap: 12px;
+  }
+
+  .hour_item {
+    padding: 10px;
+    font-size: 0.85rem;
+  }
+
+  .emergency_note {
+    padding: 12px;
+    font-size: 0.8rem;
+  }
+
+  .footer_copyright p {
+    font-size: 0.8rem;
+  }
+
+  .footer_policies a {
+    font-size: 0.8rem;
+  }
+}

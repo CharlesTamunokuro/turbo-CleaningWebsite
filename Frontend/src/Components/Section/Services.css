@@ -1,0 +1,335 @@
+/* Services Section */
+.services {
+    width: 100%;
+    padding: 80px 0;
+    background: var(--white);
+}
+
+.services_container {
+    width: 99%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.services_header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.services_header h6 {
+    color: var(--gray-light);
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.services_header h2 {
+    color: var(--black);
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin: 0;
+    font-family: var(--Parkinsans-font);
+}
+
+.services_header p {
+    color: var(--gray-light);
+    font-size: 1rem;
+    max-width: 600px;
+    line-height: 1.6;
+    margin: 10px 0 0 0;
+}
+
+/* Services Grid */
+.services_grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+    place-items: stretch;
+}
+
+.service_card {
+    background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 40px 30px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.service_card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.service_card:hover::before {
+    transform: scaleX(1);
+}
+
+.service_card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+    background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+    border-color: rgba(0, 0, 0, 0.08);
+}
+
+.service_icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #f0f0f0 0%, #e8e8e8 100%);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    color: var(--black);
+    transition: all 0.4s ease;
+}
+
+.service_card:hover .service_icon {
+    background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+    color: var(--white);
+    transform: scale(1.1);
+}
+
+.service_card h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--black);
+    margin: 0;
+    font-family: var(--Parkinsans-font);
+    line-height: 1.4;
+    transition: color 0.3s ease;
+}
+
+.service_card:hover h3 {
+    color: var(--black);
+}
+
+.service_card p {
+    font-size: 0.95rem;
+    color: var(--gray-light);
+    line-height: 1.6;
+    margin: 0;
+    flex-grow: 1;
+    transition: color 0.3s ease;
+}
+
+.service_card:hover p {
+    color: var(--gray-light);
+}
+
+.service_arrow {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #f0f0f0 0%, #e8e8e8 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: var(--black);
+    margin-top: 10px;
+    transition: all 0.4s ease;
+}
+
+.service_card:hover .service_arrow {
+    background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+    color: var(--white);
+    transform: translateX(5px);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1400px) {
+    .services_grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .services_header h2 {
+        font-size: 2.3rem;
+    }
+
+    .service_card {
+        padding: 35px 25px;
+    }
+
+    .service_card h3 {
+        font-size: 1.15rem;
+    }
+
+    .service_card p {
+        font-size: 0.9rem;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .services {
+        padding: 60px 0;
+    }
+
+    .services_container {
+        gap: 50px;
+    }
+
+    .services_grid {
+        gap: 18px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .services_grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .services_header h2 {
+        font-size: 2rem;
+    }
+
+    .services_header p {
+        font-size: 0.95rem;
+    }
+
+    .service_card {
+        padding: 30px 20px;
+        gap: 15px;
+    }
+
+    .service_icon {
+        width: 60px;
+        height: 60px;
+        font-size: 30px;
+    }
+
+    .service_card h3 {
+        font-size: 1.1rem;
+    }
+
+    .service_card p {
+        font-size: 0.85rem;
+    }
+
+    .service_arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .services {
+        padding: 50px 0;
+    }
+
+    .services_container {
+        gap: 40px;
+        width: 95%;
+    }
+
+    .services_header h6 {
+        font-size: 0.9rem;
+    }
+
+    .services_header h2 {
+        font-size: 1.7rem;
+    }
+
+    .services_header p {
+        font-size: 0.9rem;
+        max-width: 100%;
+    }
+
+    .services_grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .service_card {
+        padding: 25px 18px;
+        gap: 12px;
+    }
+
+    .service_icon {
+        width: 55px;
+        height: 55px;
+        font-size: 28px;
+    }
+
+    .service_card h3 {
+        font-size: 1rem;
+    }
+
+    .service_card p {
+        font-size: 0.8rem;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .services {
+        padding: 40px 0;
+    }
+
+    .services_container {
+        gap: 30px;
+        width: 90%;
+    }
+
+    .services_header h2 {
+        font-size: 1.4rem;
+    }
+
+    .services_header p {
+        font-size: 0.85rem;
+    }
+
+    .services_grid {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 10px;
+    }
+
+    .service_card {
+        padding: 20px 15px;
+        gap: 10px;
+    }
+
+    .service_icon {
+        width: 50px;
+        height: 50px;
+        font-size: 26px;
+    }
+
+    .service_card h3 {
+        font-size: 0.95rem;
+    }
+
+    .service_card p {
+        font-size: 0.75rem;
+    }
+
+    .service_arrow {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+}

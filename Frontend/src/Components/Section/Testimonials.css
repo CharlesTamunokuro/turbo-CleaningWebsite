@@ -1,0 +1,378 @@
+/* Testimonials Section */
+.testimonials {
+  width: 100%;
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonials_container {
+  width: 95%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.testimonials_header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.testimonials_header h6 {
+  color: #000000;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.testimonials_header h2 {
+  color: #000000;
+  font-size: 2.8rem;
+  font-weight: 600;
+  margin: 0;
+  font-family: 'Parkinsans', sans-serif;
+}
+
+.testimonials_header p {
+  color: #000000;
+  font-size: 1rem;
+  max-width: 600px;
+  line-height: 1.6;
+  margin: 10px 0 0 0;
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Slider Container */
+.testimonials_slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.slider_wrapper {
+  display: flex;
+  width: 100%;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+
+.testimonial_card {
+  min-width: 100%;
+  padding: 0;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  opacity: 0.7;
+  transform: scale(0.95);
+}
+
+.testimonial_card.active {
+  opacity: 1;
+  transform: scale(1);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial_content {
+  padding: 50px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  text-align: center;
+  min-height: 300px;
+  justify-content: center;
+}
+
+.rating {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.rating i {
+  font-size: 1.5rem;
+  color: #000000;
+}
+
+.testimonial_text {
+  font-size: 1.2rem;
+  color: #000000;
+  line-height: 1.7;
+  font-family: 'Outfit', sans-serif;
+  font-style: italic;
+  margin: 0;
+  position: relative;
+}
+
+.testimonial_text:before {
+  content: '"';
+  font-size: 4rem;
+  color: #e8e8e8;
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  font-family: 'Georgia', serif;
+}
+
+.testimonial_text:after {
+  content: '"';
+  font-size: 4rem;
+  color: #e8e8e8;
+  position: absolute;
+  bottom: -40px;
+  right: -20px;
+  font-family: 'Georgia', serif;
+}
+
+.testimonial_author {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.testimonial_author h4 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+  font-family: 'Parkinsans', sans-serif;
+}
+
+.testimonial_author p {
+  font-size: 0.95rem;
+  color: #000000;
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 500;
+}
+
+/* Slider Controls */
+.slider_controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.slider_btn {
+  width: 50px;
+  height: 50px;
+  border: 2px solid #000000;
+  background: transparent;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #000000;
+}
+
+.slider_btn:hover {
+  background: #000000;
+  color: #ffffff;
+  transform: scale(1.1);
+}
+
+.slider_btn i {
+  font-size: 1.2rem;
+}
+
+.slider_dots {
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #cccccc;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background: #000000;
+  border-color: #000000;
+}
+
+.dot:hover {
+  border-color: #000000;
+  transform: scale(1.2);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 900px) {
+  .testimonials_container {
+    width: 90%;
+    gap: 50px;
+  }
+
+  .testimonials_header h2 {
+    font-size: 2.2rem;
+  }
+
+  .testimonial_content {
+    padding: 40px 30px;
+    min-height: 280px;
+  }
+
+  .testimonial_text {
+    font-size: 1.1rem;
+  }
+
+  .testimonial_text:before,
+  .testimonial_text:after {
+    font-size: 3rem;
+  }
+
+  .slider_controls {
+    gap: 20px;
+  }
+
+  .slider_btn {
+    width: 45px;
+    height: 45px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .testimonials {
+    padding: 60px 0;
+  }
+
+  .testimonials_container {
+    gap: 40px;
+  }
+
+  .testimonials_header h2 {
+    font-size: 1.8rem;
+  }
+
+  .testimonials_header p {
+    font-size: 0.9rem;
+    max-width: 100%;
+  }
+
+  .testimonial_content {
+    padding: 30px 20px;
+    min-height: 250px;
+    gap: 25px;
+  }
+
+  .testimonial_text {
+    font-size: 1rem;
+  }
+
+  .testimonial_text:before,
+  .testimonial_text:after {
+    font-size: 2.5rem;
+    top: -15px;
+    left: -15px;
+  }
+
+  .testimonial_text:after {
+    bottom: -30px;
+    right: -15px;
+  }
+
+  .testimonial_author h4 {
+    font-size: 1.2rem;
+  }
+
+  .testimonial_author p {
+    font-size: 0.9rem;
+  }
+
+  .slider_controls {
+    gap: 15px;
+    margin-top: 30px;
+  }
+
+  .slider_btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .slider_btn i {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .testimonials {
+    padding: 50px 0;
+  }
+
+  .testimonials_container {
+    width: 95%;
+    gap: 30px;
+  }
+
+  .testimonials_header h2 {
+    font-size: 1.5rem;
+  }
+
+  .testimonials_header p {
+    font-size: 0.85rem;
+  }
+
+  .testimonial_content {
+    padding: 25px 15px;
+    min-height: 220px;
+    gap: 20px;
+  }
+
+  .rating i {
+    font-size: 1.2rem;
+  }
+
+  .testimonial_text {
+    font-size: 0.95rem;
+  }
+
+  .testimonial_text:before,
+  .testimonial_text:after {
+    display: none;
+  }
+
+  .testimonial_author h4 {
+    font-size: 1.1rem;
+  }
+
+  .testimonial_author p {
+    font-size: 0.85rem;
+  }
+
+  .slider_controls {
+    gap: 10px;
+    margin-top: 25px;
+  }
+
+  .slider_btn {
+    width: 35px;
+    height: 35px;
+  }
+
+  .slider_btn i {
+    font-size: 0.9rem;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+  }
+}

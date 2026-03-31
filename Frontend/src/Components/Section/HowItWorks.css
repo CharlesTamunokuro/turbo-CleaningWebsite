@@ -1,0 +1,333 @@
+/* How It Works Section */
+.how_it_works {
+    width: 100%;
+    padding: 80px 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.how_container {
+    width: 99%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.how_header {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.how_header h6 {
+    color: var(--gray-light);
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.how_header h2 {
+    color: var(--black);
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin: 0;
+    font-family: var(--Parkinsans-font);
+}
+
+.how_header p {
+    color: var(--gray-light);
+    font-size: 1rem;
+    max-width: 500px;
+    line-height: 1.6;
+    margin: 10px 0 0 0;
+}
+
+/* Steps Wrapper */
+.steps_wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    position: relative;
+}
+
+.step_card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+    position: relative;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    min-height: 320px;
+    max-width: 300px;
+}
+
+.step_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.step_number {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--white);
+    font-family: var(--Parkinsans-font);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.step_icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #f0f0f0 0%, #e8e8e8 100%);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    color: var(--black);
+    transition: all 0.4s ease;
+    margin-top: 20px;
+}
+
+.step_card:hover .step_icon {
+    background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+    color: var(--white);
+    transform: scale(1.1);
+}
+
+.step_content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex-grow: 1;
+}
+
+.step_content h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--black);
+    margin: 0;
+    font-family: var(--Parkinsans-font);
+    line-height: 1.4;
+}
+
+.step_content p {
+    font-size: 0.95rem;
+    color: var(--gray-light);
+    line-height: 1.6;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.step_connector {
+    position: absolute;
+    right: -25px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    z-index: 2;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+    .steps_wrapper {
+        gap: 30px;
+    }
+
+    .step_card {
+        padding: 35px 25px;
+        max-width: 280px;
+    }
+
+    .step_connector {
+        right: -20px;
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .how_it_works {
+        padding: 60px 0;
+    }
+
+    .how_container {
+        gap: 50px;
+    }
+
+    .how_header h2 {
+        font-size: 2.2rem;
+    }
+
+    .steps_wrapper {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .step_card {
+        flex-direction: row;
+        text-align: left;
+        align-items: flex-start;
+        padding: 30px 25px;
+        max-width: none;
+        min-height: auto;
+    }
+
+    .step_number {
+        position: static;
+        transform: none;
+        margin-right: 20px;
+        flex-shrink: 0;
+    }
+
+    .step_icon {
+        width: 60px;
+        height: 60px;
+        font-size: 30px;
+        margin-top: 0;
+        flex-shrink: 0;
+    }
+
+    .step_content {
+        flex-grow: 1;
+        gap: 10px;
+    }
+
+    .step_content h3 {
+        font-size: 1.2rem;
+    }
+
+    .step_content p {
+        font-size: 0.9rem;
+    }
+
+    .step_connector {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .how_it_works {
+        padding: 50px 0;
+    }
+
+    .how_container {
+        gap: 40px;
+        width: 95%;
+    }
+
+    .how_header h6 {
+        font-size: 0.9rem;
+    }
+
+    .how_header h2 {
+        font-size: 1.8rem;
+    }
+
+    .how_header p {
+        font-size: 0.9rem;
+        max-width: 100%;
+    }
+
+    .step_card {
+        padding: 25px 20px;
+        gap: 15px;
+    }
+
+    .step_number {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+        margin-right: 15px;
+    }
+
+    .step_icon {
+        width: 50px;
+        height: 50px;
+        font-size: 26px;
+    }
+
+    .step_content h3 {
+        font-size: 1.1rem;
+    }
+
+    .step_content p {
+        font-size: 0.85rem;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .how_it_works {
+        padding: 40px 0;
+    }
+
+    .how_container {
+        gap: 30px;
+        width: 90%;
+    }
+
+    .how_header h2 {
+        font-size: 1.5rem;
+    }
+
+    .how_header p {
+        font-size: 0.85rem;
+    }
+
+    .step_card {
+        padding: 20px 15px;
+        gap: 12px;
+    }
+
+    .step_number {
+        width: 35px;
+        height: 35px;
+        font-size: 0.9rem;
+        margin-right: 12px;
+    }
+
+    .step_icon {
+        width: 45px;
+        height: 45px;
+        font-size: 24px;
+    }
+
+    .step_content h3 {
+        font-size: 1rem;
+    }
+
+    .step_content p {
+        font-size: 0.8rem;
+    }
+}

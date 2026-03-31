@@ -1,0 +1,205 @@
+.service-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.service-hero {
+  background: linear-gradient(135deg, #000000 0%, #333333 100%);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.service-hero h1 {
+  font-family: 'Parkinsans', sans-serif;
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.service-hero p {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.service-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.service-description h2,
+.pricing-section h2,
+.booking-section h2 {
+  font-family: 'Parkinsans', sans-serif;
+  font-size: 2.5rem;
+  color: #000000;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.service-description p {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.1rem;
+  color: #666666;
+  text-align: center;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.service-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 80px;
+}
+
+.feature {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.feature i {
+  font-size: 3rem;
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.feature h3 {
+  font-family: 'Parkinsans', sans-serif;
+  font-size: 1.5rem;
+  color: #000000;
+  margin-bottom: 15px;
+}
+
+.feature p {
+  font-family: 'Outfit', sans-serif;
+  color: #666666;
+  line-height: 1.6;
+}
+
+.pricing-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 80px;
+}
+
+.pricing-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.pricing-card h3 {
+  font-family: 'Parkinsans', sans-serif;
+  font-size: 1.8rem;
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.price {
+  font-family: 'Parkinsans', sans-serif;
+  font-size: 2.5rem;
+  color: #000000;
+  margin-bottom: 30px;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.pricing-card li {
+  font-family: 'Outfit', sans-serif;
+  color: #666666;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.pricing-card li:before {
+  content: '✓';
+  color: #000000;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.booking-section {
+  background: white;
+  padding: 60px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.booking-section p {
+  font-family: 'Outfit', sans-serif;
+  color: #666666;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.booking-btn {
+  background: linear-gradient(135deg, #000000 0%, #333333 100%);
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 25px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.booking-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .service-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .service-hero p {
+    font-size: 1rem;
+  }
+  
+  .service-description h2,
+  .pricing-section h2,
+  .booking-section h2 {
+    font-size: 2rem;
+  }
+  
+  .service-features,
+  .pricing-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .feature,
+  .pricing-card {
+    padding: 30px 20px;
+  }
+}

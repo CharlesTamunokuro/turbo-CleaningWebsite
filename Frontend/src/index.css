@@ -1,0 +1,20 @@
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --black: #000000;
+    --gray-light: #666666;
+    --primary-color: #000000;
+    --primary-light: #f9f9f9;
+    --secondary-color: #333333;
+    --secondary-dark: #1a1a1a;
+    --secondary-light: #e8e8e8;
+    --white: #FFFFFF;
+    --black-light: #f0f0f0;
+    --gray: #cccccc;
+    --Parkinsans-font: "Parkinsans", sans-serif;
+    --Winky-font: "Winky Sans", sans-serif;
+    --transition-fast: all .4s ease-in-out;
+    --transition-slow: all .6s ease-in-out;
+}
