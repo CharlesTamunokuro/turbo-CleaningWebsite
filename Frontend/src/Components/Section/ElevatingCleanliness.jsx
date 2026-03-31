@@ -1,9 +1,9 @@
 import React, { useState } from 'react'
 import './ElevatingCleanliness.css'
-import HeroImage from '../../Assets/Images/hero2.jpg'
-import growth_img1 from '../../Assets/Images/hero3.jpg'
-import growth_img2 from '../../Assets/Images/growth-close_img2.webp'
-import growth_img3 from '../../Assets/Images/hero4.jpg'
+import HeroImage from '../../assets/Images/hero2.jpg'
+import growth_img1 from '../../assets/Images/hero3.jpg'
+import growth_img2 from '../../assets/Images/growth-close_img2.webp'
+import growth_img3 from '../../assets/Images/hero4.jpg'
 
 const ElevatingCleanliness = () => {
   return (

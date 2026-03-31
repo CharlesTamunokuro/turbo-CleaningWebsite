@@ -1,8 +1,8 @@
 import React from 'react'
 import './Hero.css'
-import growth_img1 from '../../Assets/Images/growth-close_img1.webp'
-import growth_img2 from '../../Assets/Images/growth-close_img2.webp'
-import growth_img3 from '../../Assets/Images/growth-close_img3.webp'    
+import growth_img1 from '../../assets/Images/growth-close_img1.webp'
+import growth_img2 from '../../assets/Images/growth-close_img2.webp'
+import growth_img3 from '../../assets/Images/growth-close_img3.webp'    
 
 const Hero = () => {
   return (

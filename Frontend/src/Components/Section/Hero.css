@@ -4,7 +4,7 @@
     display: flex;
     justify-content: flex-start;
     align-items: center;
-    background-image: url(src/Assets/Images/hero1.jpg);
+    background-image: url('/src/assets/Images/hero1.jpg');
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
