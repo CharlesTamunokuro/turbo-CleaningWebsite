@@ -1,6 +1,4 @@
 {
-  "buildCommand": "cd Frontend && npm install && npm run build",
-  "outputDirectory": "Frontend/dist",
-  "devCommand": "cd Frontend && npm run dev",
-  "installCommand": "npm install"
+  "buildCommand": "npm --prefix Frontend install && npm --prefix Frontend run build",
+  "outputDirectory": "Frontend/dist"
 }
